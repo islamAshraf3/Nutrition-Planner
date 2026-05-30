@@ -1,0 +1,42 @@
+# Environment variables — never commit API keys
+.env
+
+# FAISS index (large binary, rebuilt on first run)
+food_index.faiss
+food_index_meta.pkl
+
+# USDA food database CSVs (38MB — download instructions in README)
+FoodData_Central_sr_legacy_food_csv_2018-04/
+
+# Next.js build output
+frontend/.next/
+frontend/node_modules/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# macOS
+.DS_Store
+
+# Windows temp files
+~$*
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# IDE
+.vscode/
+.idea/

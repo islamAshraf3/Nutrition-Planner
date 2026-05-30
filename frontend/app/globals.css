@@ -1,0 +1,20 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* HeroUI Select dropdown — solid background so it never bleeds through */
+[data-slot="popover-content"] {
+  z-index: 9999 !important;
+  background-color: #ffffff !important;
+  border: 1px solid #e5e7eb !important;
+  border-radius: 12px !important;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.12) !important;
+}
+[data-slot="listbox-wrapper"] {
+  z-index: 9999 !important;
+  background-color: #ffffff !important;
+}

@@ -1,0 +1,21 @@
+# NutriPlan — Python dependencies
+# Install with: pip install -r requirements.txt
+
+# API framework
+fastapi==0.136.1
+uvicorn[standard]==0.46.0
+python-multipart==0.0.27
+
+# LLM client (Groq — Llama 3.1)
+groq==1.2.0
+
+# RAG pipeline
+faiss-cpu==1.14.2
+sentence-transformers==5.5.1
+
+# Data processing
+pandas==3.0.2
+requests==2.32.5
+
+# Configuration
+python-dotenv==1.2.2
