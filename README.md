@@ -2,7 +2,23 @@
 
 An AI-powered personalized daily meal planner that generates accurate, macro-balanced meal plans from a real food database — not LLM guesses.
 
-![App Screenshot](img/InterfaceImage.png)
+### Input — Describe Yourself
+![Describe Yourself](img/Capture.PNG)
+
+### Input — Manual Entry
+![Manual Entry](img/Capture4.PNG)
+
+### Input — InBody Scan
+![InBody Scan](img/Capture5.PNG)
+
+### Daily Targets vs Planned
+![Daily Targets](img/Capture1.PNG)
+
+### Meal Plan
+![Meal Plan](img/Capture2.PNG)
+
+### Food Swap
+![Food Swap](img/Capture3.PNG)
 
 ---
 
