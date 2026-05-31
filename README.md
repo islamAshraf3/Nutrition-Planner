@@ -1,4 +1,4 @@
-# 🥗 NutriPlan — AI Nutrition Planner
+#  NutriPlan — AI Nutrition Planner
 
 An AI-powered personalized daily meal planner that generates accurate, macro-balanced meal plans from a real food database — not LLM guesses.
 
